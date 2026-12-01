@@ -1,7 +1,7 @@
 # Project Documentation Context
 
-**Generated**: 2026-11-30T02:10:18.065865+00:00
-**Source SHA**: 17ac6f1caa8def2b2e2bd1805627d48c4c94c9ff
+**Generated**: 2026-12-01T02:12:23.323289+00:00
+**Source SHA**: 1760ae44a7c38bced877327bcdcad7eb1d42e474
 **Max Size**: 150,000 characters
 
 This file provides comprehensive context about the project for AI agents and developers.
