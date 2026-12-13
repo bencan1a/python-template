@@ -10,6 +10,14 @@ Each entry includes:
 
 ---
 
+## Build at 2026-12-13T02:10:51.674671+00:00
+**Source SHA**: 861340f309ba21e33342233e241e5967ca6f82d3
+
+### Changes
+- Regenerated API documentation
+- Rebuilt CONTEXT.md (3,849 chars)
+- Updated SUMMARY.md
+
 ## Build at 2026-12-12T02:10:30.070531+00:00
 **Source SHA**: eba22790c2814839b6f1584a7b2f66334dc9dd3a
 
